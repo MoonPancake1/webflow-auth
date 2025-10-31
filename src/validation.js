@@ -8,3 +8,7 @@ function sanitizeInput(input) {
 }
 
 module.exports = { validateEmail };
+
+function validatePassword(password) {
+    return password.length >= 8;
+}
